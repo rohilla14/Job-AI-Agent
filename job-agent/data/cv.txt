@@ -1,0 +1,14 @@
+John Doe
+Software Engineer
+
+Experienced software engineer with 5+ years building web applications, automation tools, and data pipelines.
+
+Skills: Python, Django, Flask, REST APIs, SQL, Git, Docker, AWS
+
+Experience:
+- Developed automation tools for recruiting and candidate management.
+- Built ETL pipelines and data integration systems.
+- Led backend development for SaaS products.
+
+Target:
+Seeking remote roles in software engineering, AI automation, or data engineering.
